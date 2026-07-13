@@ -1,0 +1,33 @@
+[project]
+name = "india-travel-planner"
+version = "0.1.0"
+description = "A multi-agent travel planner for India, grounded in a Wikivoyage corpus"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",      # Orchestrator / Research / Logistics / Budget
+    "google-genai>=1.0",    # Review agent — deliberately a different model family
+    "pydantic>=2",          # the contracts between agents (architecture.md §3)
+    "python-dotenv>=1.0",
+]
+
+# The Wikivoyage crawl (scripts/) deliberately has no third-party dependencies —
+# it runs on stdlib urllib. Keep it that way; it makes the corpus reproducible
+# from a bare Python install.
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+web = ["fastapi>=0.100", "uvicorn>=0.20"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["planner*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Tests that spend money and need a network. Excluded by default so the suite stays
+# fast and offline; run them with `pytest -m live` when touching an adapter.
+addopts = "-m 'not live'"
+markers = ["live: hits a real provider API (needs both keys)"]

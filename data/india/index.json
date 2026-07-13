@@ -1,0 +1,26 @@
+{
+  "source": "https://en.wikivoyage.org/wiki/India",
+  "license": "CC BY-SA 4.0 — Wikivoyage contributors",
+  "places": 1460,
+  "listings": 19820,
+  "places_by_kind": {
+    "country": 1,
+    "region": 220,
+    "city": 1078,
+    "park": 103,
+    "district": 58
+  },
+  "listings_by_kind": {
+    "see": 7080,
+    "sleep": 4847,
+    "do": 1438,
+    "buy": 1052,
+    "eat": 3166,
+    "drink": 689,
+    "other": 873,
+    "go": 675
+  },
+  "cities_with_listings": 966,
+  "geocoded_listings": 9801,
+  "priced_listings": 3257
+}

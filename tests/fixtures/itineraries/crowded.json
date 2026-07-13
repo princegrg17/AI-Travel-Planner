@@ -1,0 +1,88 @@
+{
+  "constraints": {
+    "region": null,
+    "duration_days": 2,
+    "cities": [
+      "Agra"
+    ],
+    "budget_inr": "20000",
+    "currency_note": null,
+    "traveler_type": "resident",
+    "preferences": [
+      "forts",
+      "street food"
+    ],
+    "avoidances": [
+      "crowds"
+    ],
+    "unstated": [
+      "travel dates",
+      "party size",
+      "pace"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "city": "Agra",
+      "lodging_area": "Taj Ganj",
+      "blocks": [
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Agra",
+            "name": "Taj Mahal",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "low",
+            "est_cost_inr": "1300",
+            "lat": 27.175,
+            "lon": 78.041944,
+            "why_it_fits": "the headline sight",
+            "source": "https://en.wikivoyage.org/wiki/Agra"
+          },
+          "travel_minutes": 30,
+          "note": "Saturday, 12:00-15:00 — peak hour"
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 2,
+      "city": "Agra",
+      "lodging_area": "Taj Ganj",
+      "blocks": [
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Agra",
+            "name": "Agra Fort",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "low",
+            "est_cost_inr": "650",
+            "lat": 27.179583,
+            "lon": 78.021297,
+            "why_it_fits": "forts",
+            "source": "https://en.wikivoyage.org/wiki/Agra"
+          },
+          "travel_minutes": 25,
+          "note": "Sunday midday"
+        }
+      ],
+      "intercity_transit": null
+    }
+  ],
+  "budget": {
+    "stay": "2000",
+    "transport": "1200",
+    "food": "800",
+    "activities": "1950",
+    "total": "5950",
+    "over_budget": false,
+    "swaps": [],
+    "missing_prices": []
+  },
+  "summary": "The two great Mughal monuments, at leisure in the middle of the day.",
+  "caveats": []
+}

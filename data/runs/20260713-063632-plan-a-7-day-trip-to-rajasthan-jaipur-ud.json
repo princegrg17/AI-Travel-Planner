@@ -1,0 +1,518 @@
+{
+  "id": "20260713-063632-plan-a-7-day-trip-to-rajasthan-jaipur-ud",
+  "request": "Plan a 7-day trip to Rajasthan. Jaipur + Udaipur + Jodhpur. ₹60,000 budget. Love forts and street food, hate crowds.",
+  "created_at": "2026-07-13T06:36:32.450536+00:00",
+  "passed": false,
+  "revisions": 1,
+  "cost_usd": 0.6075,
+  "seconds": 437.5,
+  "gaps": [
+    "street food: the corpus knows of almost nothing matching this in Udaipur (0), Jodhpur (0) — this trip will be thinner on it there than the traveller asked for"
+  ],
+  "itinerary": {
+    "constraints": {
+      "region": "Rajasthan",
+      "duration_days": 7,
+      "cities": [
+        "Jaipur",
+        "Udaipur",
+        "Jodhpur"
+      ],
+      "budget_inr": "60000",
+      "currency_note": null,
+      "traveler_type": "resident",
+      "preferences": [
+        "forts",
+        "street food"
+      ],
+      "avoidances": [
+        "crowds"
+      ],
+      "unstated": [
+        "travel dates",
+        "party size",
+        "pace",
+        "dietary needs"
+      ]
+    },
+    "days": [
+      {
+        "day": 1,
+        "city": "Jaipur",
+        "lodging_area": "Arya Niwas, central Jaipur",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Amber Fort",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "high",
+              "est_cost_inr": "100",
+              "lat": 26.985486,
+              "lon": 75.851345,
+              "why_it_fits": "The headline fort they'll still want to see for its scale, but flagged high-crowd so it's scheduled at dawn opening, not midday.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 9,
+            "note": "Visited right at 8AM opening to avoid the high tour-bus crowds that build later."
+          },
+          {
+            "time_of_day": "afternoon",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Panna Meena Ka Kund Stepwell",
+              "kind": "sight",
+              "priority": "must_do",
+              "crowd_level": "low",
+              "est_cost_inr": "0",
+              "lat": 26.991105,
+              "lon": 75.851229,
+              "why_it_fits": "A quiet stepped well near Amber that almost no tour groups stop at, exactly the crowd-avoiding secondary sight they want.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 5,
+            "note": "Quiet stepwell near Amber, low crowds."
+          },
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Rawat Mishthan Bhandar",
+              "kind": "food",
+              "priority": "must_do",
+              "crowd_level": "medium",
+              "est_cost_inr": "250",
+              "lat": 26.9213,
+              "lon": 75.7952,
+              "why_it_fits": "Famous pyaz ki kachori spot — street-food-grade snacking they explicitly asked for.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 40,
+            "note": "Street-food stop for pyaz ki kachori."
+          }
+        ],
+        "intercity_transit": null
+      },
+      {
+        "day": 2,
+        "city": "Jaipur",
+        "lodging_area": "Arya Niwas, central Jaipur",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Jaigarh Fort",
+              "kind": "sight",
+              "priority": "must_do",
+              "crowd_level": "low",
+              "est_cost_inr": "35",
+              "lat": 26.986654,
+              "lon": 75.845654,
+              "why_it_fits": "They love forts and hate crowds — this 'strongest of the three forts' overlooking Amber sees a fraction of Amber's tour-bus traffic.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 9,
+            "note": "Low-crowd fort overlooking Amber."
+          },
+          {
+            "time_of_day": "afternoon",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Nahargarh Fort",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "50",
+              "lat": 26.939946,
+              "lon": 75.816768,
+              "why_it_fits": "A fort with skyline views that draws a real sunset crowd, so best visited at opening rather than dusk if they truly want to avoid crowds.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 25,
+            "note": "Visited at opening hours rather than sunset, since sunset draws real crowds here."
+          },
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Jaipur",
+              "name": "Bapu Bazaar and Nehru bazaar",
+              "kind": "experience",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": null,
+              "lon": null,
+              "why_it_fits": "A chaotic local bazaar for wandering and snacking, giving the street-food/street-life feel they're after.",
+              "source": "https://en.wikivoyage.org/wiki/Jaipur"
+            },
+            "travel_minutes": 18,
+            "note": null
+          }
+        ],
+        "intercity_transit": null
+      },
+      {
+        "day": 3,
+        "city": "Udaipur",
+        "lodging_area": "Jagat Niwas Palace Hotel, Old City near the lake",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Udaipur",
+              "name": "Gulab Bagh and Zoo",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "low",
+              "est_cost_inr": "0",
+              "lat": 24.571389,
+              "lon": 73.692778,
+              "why_it_fits": "A genuinely quiet garden alternative to the mobbed Saheliyon ki Badi, better suited to someone who dislikes crowds.",
+              "source": "https://en.wikivoyage.org/wiki/Udaipur"
+            },
+            "travel_minutes": 8,
+            "note": "A gentle, quiet rest-buffer activity after the overnight train, before tackling City Palace."
+          },
+          {
+            "time_of_day": "afternoon",
+            "finding": {
+              "city": "Udaipur",
+              "name": "Udaipur City Palace",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "high",
+              "est_cost_inr": "300",
+              "lat": 24.576701,
+              "lon": 73.683494,
+              "why_it_fits": "The palace-fort complex they'd regret skipping, but scheduled with a rest buffer after the overnight train given how busy it gets by mid-morning.",
+              "source": "https://en.wikivoyage.org/wiki/Udaipur"
+            },
+            "travel_minutes": 5,
+            "note": "Scheduled after a rest buffer, in the afternoon once the mid-morning rush has thinned."
+          },
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Udaipur",
+              "name": "Natraj Dining Hall & Restaurant",
+              "kind": "food",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": null,
+              "lon": null,
+              "why_it_fits": "Unlimited local thali, a low-cost way to sample Rajasthani home-style food as they wanted, without the tourist-rooftop markup.",
+              "source": "https://en.wikivoyage.org/wiki/Udaipur"
+            },
+            "travel_minutes": 16,
+            "note": null
+          }
+        ],
+        "intercity_transit": {
+          "origin": "Jaipur",
+          "dest": "Udaipur",
+          "mode": "overnight_train",
+          "duration_minutes": 522,
+          "cost_inr": "650.0",
+          "overnight": true,
+          "note": "You boarded the overnight train in Jaipur the previous evening and arrive this morning — no hotel was needed for that night, and today is a full day."
+        }
+      },
+      {
+        "day": 4,
+        "city": "Udaipur",
+        "lodging_area": "Jagat Niwas Palace Hotel, Old City near the lake",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Udaipur",
+              "name": "Bagore-ki-Haveli",
+              "kind": "sight",
+              "priority": "must_do",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": 24.579669,
+              "lon": 73.680036,
+              "why_it_fits": "A lakeside haveli-museum that's atmospheric without the queue-lines of the City Palace, satisfying their heritage interest at a calmer pace.",
+              "source": "https://en.wikivoyage.org/wiki/Udaipur"
+            },
+            "travel_minutes": 8,
+            "note": null
+          },
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Udaipur",
+              "name": "Doodh Talai",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": 24.56843,
+              "lon": 73.684768,
+              "why_it_fits": "A sunset viewpoint over the lake that's calmer than the packed ghats, for the panoramic view without the density.",
+              "source": "https://en.wikivoyage.org/wiki/Udaipur"
+            },
+            "travel_minutes": 5,
+            "note": "Calmer sunset viewpoint over the lake, avoiding the packed ghats."
+          }
+        ],
+        "intercity_transit": null
+      },
+      {
+        "day": 5,
+        "city": "Jodhpur",
+        "lodging_area": "Near Mehrangarh, Old City",
+        "blocks": [
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Shandar Sweet Home",
+              "kind": "food",
+              "priority": "must_do",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": null,
+              "lon": null,
+              "why_it_fits": "Locals-favourite spot for Jodhpur street specialties like gulab jamun ki sabzi, exactly the street-food scene they asked for.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 8,
+            "note": "Arrival evening after the day-long train; single block only, street-food stop."
+          }
+        ],
+        "intercity_transit": {
+          "origin": "Udaipur",
+          "dest": "Jodhpur",
+          "mode": "train",
+          "duration_minutes": 348,
+          "cost_inr": "520.0",
+          "overnight": false,
+          "note": "262 km by train (day) or road, ~5.8h."
+        }
+      },
+      {
+        "day": 6,
+        "city": "Jodhpur",
+        "lodging_area": "Near Mehrangarh, Old City",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Mehrangarh Fort",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "high",
+              "est_cost_inr": "600",
+              "lat": 26.298056,
+              "lon": 73.018889,
+              "why_it_fits": "The largest fort in Rajasthan and the reason they're in Jodhpur — flagged high-crowd so it's best done right at opening.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 8,
+            "note": "Visited right at opening to avoid the high daytime crowds."
+          },
+          {
+            "time_of_day": "afternoon",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Jaswant Thada",
+              "kind": "sight",
+              "priority": "must_do",
+              "crowd_level": "low",
+              "est_cost_inr": "30",
+              "lat": 26.303889,
+              "lon": 73.025278,
+              "why_it_fits": "Marble cenotaphs beside a quiet lake right next to the fort, the calm counterpoint to Mehrangarh's crowds.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 5,
+            "note": "Quiet marble cenotaphs, calm counterpoint right next to the fort."
+          },
+          {
+            "time_of_day": "evening",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Umaid Bhawan Palace",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": 26.280833,
+              "lon": 73.046944,
+              "why_it_fits": "A 20th-century palace-turned-museum that rounds out their fort/palace interest without Mehrangarh's density.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 13,
+            "note": null
+          }
+        ],
+        "intercity_transit": null
+      },
+      {
+        "day": 7,
+        "city": "Jodhpur",
+        "lodging_area": "Near Mehrangarh, Old City",
+        "blocks": [
+          {
+            "time_of_day": "morning",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Ranisar Padamsar",
+              "kind": "sight",
+              "priority": "nice_to_have",
+              "crowd_level": "low",
+              "est_cost_inr": "0",
+              "lat": null,
+              "lon": null,
+              "why_it_fits": "A near-empty historic water tank inside the fort precinct, ideal for someone actively avoiding crowds.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 8,
+            "note": "Near-empty historic water tank, ideal for avoiding crowds."
+          },
+          {
+            "time_of_day": "afternoon",
+            "finding": {
+              "city": "Jodhpur",
+              "name": "Pukhraj Ji Ki Dhani",
+              "kind": "food",
+              "priority": "nice_to_have",
+              "crowd_level": "medium",
+              "est_cost_inr": "0",
+              "lat": null,
+              "lon": null,
+              "why_it_fits": "Affordable dal bati churma, scheduled as an evening meal on the last day rather than a rushed midday stop.",
+              "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+            },
+            "travel_minutes": 16,
+            "note": "Moved to afternoon so it's not a rushed midday stop, as a relaxed final meal."
+          }
+        ],
+        "intercity_transit": null
+      }
+    ],
+    "budget": {
+      "stay": "6899",
+      "transport": "2969.0",
+      "food": "6000",
+      "activities": "1115",
+      "total": "16983.0",
+      "over_budget": false,
+      "swaps": [],
+      "missing_prices": [
+        "Panna Meena Ka Kund Stepwell (Jaipur): the listing quotes no price — uncosted",
+        "Bapu Bazaar and Nehru bazaar (Jaipur): the listing quotes no price — uncosted",
+        "Gulab Bagh and Zoo (Udaipur): the listing quotes no price — uncosted",
+        "Bagore-ki-Haveli (Udaipur): the listing quotes no price — uncosted",
+        "Doodh Talai (Udaipur): the listing quotes no price — uncosted",
+        "Umaid Bhawan Palace (Jodhpur): the listing quotes no price — uncosted",
+        "Ranisar Padamsar (Jodhpur): the listing quotes no price — uncosted"
+      ],
+      "excludes": [
+        "visas, travel insurance, and shopping"
+      ]
+    },
+    "summary": "Your week runs Jaipur to Udaipur to Jodhpur, and it's built around what you actually asked for: forts, snacks, and as few tour buses as possible. Jaipur gives you two days — Amber Fort at dawn opening so you beat its crowds, then the quieter Jaigarh above it, the almost-empty Panna Meena Ka Kund stepwell, and kachoris at Rawat Mishthan Bhandar. Be honest with yourself about Nahargarh: it draws a real sunset crowd, so it's scheduled at opening instead, which means you trade the famous dusk view for actually being able to move — take it or skip it. You then cross to Udaipur on the overnight train, and Day 3 morning is deliberately kept light so you can rest after the sleeper before the City Palace, which gets busy fast; from there Jodhpur closes the trip with Mehrangarh (again, go right at opening) balanced by the calm of Jaswant Thada and Ranisar Padamsar.\n\nTwo things to know going in. First, the street food you wanted is a Jaipur strength and a weakness elsewhere — the corpus turned up essentially nothing matching it in Udaipur or Jodhpur, so beyond spots like Natraj's thali and Shandar Sweet Home you'll largely be finding it yourself in those cities, and that's a real gap against what you asked for. Second, the ₹16,983 total is genuinely under your ₹60,000 budget, but part of that is because several sights — the Jaipur stepwell and bazaar, Gulab Bagh, Bagore-ki-Haveli, Doodh Talai, Umaid Bhawan and Ranisar Padamsar — carry no price in our source, so they're uncosted rather than free; assume small entry fees on top, plus the visas, insurance and shopping the total doesn't cover.",
+    "caveats": [
+      "street food: the corpus knows of almost nothing matching this in Udaipur (0), Jodhpur (0) — this trip will be thinner on it there than the traveller asked for",
+      "internally_coherent: Day 2 places Nahargarh Fort in the 'afternoon' block, but the notes explicitly claim it is 'Visited at opening hours'. Day 7 places Pukhraj Ji Ki Dhani in the 'afternoon' block, but the notes state it is 'scheduled as an evening meal'."
+    ]
+  },
+  "review": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "day_count",
+        "passed": true,
+        "evidence": "itinerary has 7 day(s); the request asked for 7"
+      },
+      {
+        "name": "cities_covered",
+        "passed": true,
+        "evidence": "all requested cities appear: ['jaipur', 'jodhpur', 'udaipur']"
+      },
+      {
+        "name": "budget_within_limit",
+        "passed": true,
+        "evidence": "₹16,983 of a ₹60,000 budget"
+      },
+      {
+        "name": "intracity_transit_cap",
+        "passed": true,
+        "evidence": "no day exceeds 90 min of local transit"
+      },
+      {
+        "name": "intercity_hop_count",
+        "passed": true,
+        "evidence": "2 hop(s) across 3 cities (≤2 allowed)"
+      },
+      {
+        "name": "findings_exist_in_corpus",
+        "passed": true,
+        "evidence": "all 17 recommendation(s) trace to a Wikivoyage listing"
+      },
+      {
+        "name": "attractions_priced_for_traveler",
+        "passed": true,
+        "evidence": "all 6 priced attraction(s) costed at the resident rate"
+      },
+      {
+        "name": "matches_stated_interests",
+        "passed": true,
+        "evidence": "The plan heavily features forts (Amber, Jaigarh, Nahargarh, City Palace, Mehrangarh) and includes specific street food spots (Rawat Mishthan Bhandar, Shandar Sweet Home) as requested."
+      },
+      {
+        "name": "respects_avoidances",
+        "passed": true,
+        "evidence": "The itinerary actively accounts for the 'hate crowds' constraint by scheduling major sites like Amber Fort and Mehrangarh Fort at dawn opening, and includes deliberately quiet alternatives like Panna Meena Ka Kund, Jaigarh Fort, and Jaswant Thada."
+      },
+      {
+        "name": "realistic_pacing",
+        "passed": true,
+        "evidence": "The daily load is light (max 3 items per day) and accounts for post-travel fatigue (e.g., resting on Day 3 morning after the overnight train, and keeping Day 5 light after a 5.8-hour train)."
+      },
+      {
+        "name": "internally_coherent",
+        "passed": false,
+        "evidence": "Day 2 places Nahargarh Fort in the 'afternoon' block, but the notes explicitly claim it is 'Visited at opening hours'. Day 7 places Pukhraj Ji Ki Dhani in the 'afternoon' block, but the notes state it is 'scheduled as an evening meal'."
+      }
+    ],
+    "revision_instructions": "logistics: Resolve the time-block contradictions. If Nahargarh Fort (Day 2) is visited at opening, it must be in the morning block. If Pukhraj Ji Ki Dhani (Day 7) is an evening meal, it must be in the evening block. Update the blocks or rewrite the notes to match.",
+    "judgment_checks_ran": true
+  },
+  "attempts": [
+    {
+      "n": 0,
+      "reran": [],
+      "passed": false,
+      "failed": [
+        "respects_avoidances",
+        "realistic_pacing",
+        "internally_coherent"
+      ],
+      "seconds": 141.3,
+      "cost_usd": 0.2638
+    },
+    {
+      "n": 1,
+      "reran": [
+        "logistics",
+        "research",
+        "synthesis"
+      ],
+      "passed": false,
+      "failed": [
+        "internally_coherent"
+      ],
+      "seconds": 296.2,
+      "cost_usd": 0.3437
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Secrets — never commit
+.env
+
+# Wikivoyage page cache: large, and fully reproducible via scripts/crawl_india.py
+.cache/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+scripts/crawl.log

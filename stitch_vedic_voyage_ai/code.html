@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BharatAI Luxury Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#2e3037",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "tertiary-fixed": "#6ffbbe",
+                      "primary": "#ffc174",
+                      "surface-container-lowest": "#0c0e14",
+                      "on-secondary-fixed-variant": "#832600",
+                      "on-tertiary": "#003824",
+                      "surface-container-highest": "#33343b",
+                      "surface-variant": "#33343b",
+                      "error": "#ffb4ab",
+                      "surface-container-low": "#191b22",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "surface-tint": "#ffb95f",
+                      "on-primary-fixed-variant": "#653e00",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed": "#390c00",
+                      "on-primary-container": "#613b00",
+                      "inverse-primary": "#855300",
+                      "on-tertiary-container": "#004e34",
+                      "secondary-fixed-dim": "#ffb59d",
+                      "outline": "#a08e7a",
+                      "secondary-fixed": "#ffdbd0",
+                      "secondary-container": "#b43700",
+                      "secondary": "#ffb59d",
+                      "on-background": "#e2e2eb",
+                      "surface-container-high": "#282a30",
+                      "on-error": "#690005",
+                      "on-primary-fixed": "#2a1700",
+                      "on-primary": "#472a00",
+                      "surface-dim": "#111319",
+                      "primary-fixed": "#ffddb8",
+                      "on-secondary": "#5d1800",
+                      "primary-container": "#f59e0b",
+                      "inverse-surface": "#e2e2eb",
+                      "on-surface": "#e2e2eb",
+                      "on-surface-variant": "#d8c3ad",
+                      "on-secondary-container": "#ffd8cc",
+                      "error-container": "#93000a",
+                      "background": "#111319",
+                      "surface": "#111319",
+                      "tertiary-container": "#30c88f",
+                      "on-tertiary-fixed": "#002113",
+                      "surface-container": "#1e1f26",
+                      "tertiary": "#56e5a9",
+                      "outline-variant": "#534434",
+                      "surface-bright": "#373940",
+                      "primary-fixed-dim": "#ffb95f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "12px",
+                      "xs": "4px",
+                      "xl": "80px",
+                      "gutter": "24px",
+                      "md": "24px",
+                      "lg": "48px",
+                      "base": "8px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        :root {
+            --bg-color: #0f1117;
+            --amber: #f59e0b;
+            --terracotta: #c2410c;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: #e2e2eb;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Shader Background with Noise */
+        .shader-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -1;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+        }
+
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(15, 17, 23, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 0.16);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Input */
+        .glass-input {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 0.5rem;
+            color: #e2e2eb;
+            transition: all 0.3s ease;
+            width: 100%;
+            padding: 1rem;
+            resize: none;
+            height: 8rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.125rem;
+        }
+
+        .glass-input:focus {
+            outline: none;
+            border-color: var(--amber);
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: linear-gradient(180deg, var(--amber) 0%, #d97706 100%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            color: #ffffff;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 0 20px rgba(245, 158, 11, 0.3);
+        }
+
+        /* Animations */
+        .shimmer-text {
+            background: linear-gradient(to right, #ffc174 20%, #ffffff 40%, #ffffff 60%, #ffc174 80%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .float-anim {
+            animation: float 4s ease-in-out infinite;
+        }
+        .float-anim:nth-child(2) { animation-delay: 1s; }
+        .float-anim:nth-child(3) { animation-delay: 2s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .fade-in-stagger {
+            opacity: 0;
+            animation: fadeInStagger 0.6s ease-out forwards;
+        }
+        
+        @keyframes fadeInStagger {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Pipeline */
+        .pipeline-line {
+            position: absolute;
+            left: 11px;
+            top: 24px;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.1) 100%);
+        }
+        
+        .pipeline-line.animated {
+            background: linear-gradient(to bottom, rgba(245, 158, 11, 0.5) 0%, rgba(255, 255, 255, 0.1) 100%);
+            background-size: 100% 200%;
+            animation: flowDown 2s linear infinite;
+        }
+        
+        @keyframes flowDown {
+            0% { background-position: 0% -100%; }
+            100% { background-position: 0% 100%; }
+        }
+
+        .loader {
+            border: 2px solid rgba(245, 158, 11, 0.2);
+            border-top: 2px solid var(--amber);
+            border-radius: 50%;
+            width: 16px;
+            height: 16px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Badges */
+        .badge {
+            padding: 0.125rem 0.375rem;
+            border-radius: 0.25rem;
+            font-size: 0.625rem;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        
+        .badge-outline {
+            border: 1px solid rgba(160, 142, 122, 0.3);
+            color: #a08e7a;
+        }
+        
+        .badge-accent {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--amber);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Shader Canvas -->
+<canvas class="shader-bg" id="glcanvas"></canvas>
+<div class="noise-overlay"></div>
+<!-- Top Navigation -->
+<nav class="bg-[#0c0e14]/80 backdrop-blur-3xl top-0 border-b border-white/10 z-50 sticky w-full">
+<div class="flex justify-between items-center w-full px-6 max-w-7xl mx-auto h-20">
+<div class="flex items-center gap-4">
+<span class="font-bold text-2xl text-[#ffc174] font-['Plus_Jakarta_Sans']">BharatAI Luxury</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#ffc174] font-bold border-b-2 border-[#ffc174] pb-1" href="#">Itineraries</a>
+<a class="text-[#d8c3ad] hover:text-[#ffc174] transition-colors" href="#">Destinations</a>
+<a class="text-[#d8c3ad] hover:text-[#ffc174] transition-colors" href="#">Concierge</a>
+<a class="text-[#d8c3ad] hover:text-[#ffc174] transition-colors" href="#">About</a>
+</div>
+<div>
+<button class="text-[#d8c3ad] hover:text-[#ffc174]">Sign In</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow flex flex-col relative z-10 w-full">
+<!-- Hero Section -->
+<section class="relative min-h-[800px] flex flex-col justify-center items-center px-6 pt-20 pb-20 overflow-hidden">
+<div class="max-w-4xl mx-auto w-full relative z-10 text-center flex flex-col items-center">
+<h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    A trip through India, <span class="shimmer-text">checked.</span>
+</h1>
+<p class="text-lg text-[#d8c3ad] max-w-2xl mb-8">
+                    Our 5-agent pipeline processes millions of data points across the Wikivoyage corpus to curate personalized luxury travel experiences with unyielding precision.
+                </p>
+<div class="flex flex-wrap justify-center gap-4 mb-12">
+<div class="glass-card px-4 py-2 flex items-center gap-2 float-anim fade-in-stagger" style="animation-delay: 0ms;">
+<span class="material-symbols-outlined text-[#ffc174]">list_alt</span>
+<span class="text-sm">19,820 listings</span>
+</div>
+<div class="glass-card px-4 py-2 flex items-center gap-2 float-anim fade-in-stagger" style="animation-delay: 50ms;">
+<span class="material-symbols-outlined text-[#ffc174]">location_on</span>
+<span class="text-sm">1,460 places</span>
+</div>
+<div class="glass-card px-4 py-2 flex items-center gap-2 float-anim fade-in-stagger" style="animation-delay: 100ms;">
+<span class="material-symbols-outlined text-[#ffc174]">data_check</span>
+<span class="text-sm">Corpus-grounded</span>
+</div>
+</div>
+<!-- Input Area -->
+<div class="w-full max-w-3xl glass-card p-6 md:p-8 flex flex-col gap-4 fade-in-stagger" style="animation-delay: 150ms;">
+<textarea class="glass-input" placeholder="Where do you want to go? e.g. 10 days in Rajasthan focusing on heritage hotels..."></textarea>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1 border border-white/10 rounded-full text-xs text-[#d8c3ad] hover:text-[#ffc174] hover:border-[#ffc174]/50 transition-colors">7 days in Rajasthan</button>
+<button class="px-3 py-1 border border-white/10 rounded-full text-xs text-[#d8c3ad] hover:text-[#ffc174] hover:border-[#ffc174]/50 transition-colors">5 days in Kerala</button>
+<button class="px-3 py-1 border border-white/10 rounded-full text-xs text-[#d8c3ad] hover:text-[#ffc174] hover:border-[#ffc174]/50 transition-colors">Golden Triangle Luxury</button>
+</div>
+<div class="flex justify-end mt-2">
+<button class="btn-primary">
+<span class="material-symbols-outlined">magic_button</span>
+                            Plan this trip
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Planning View -->
+<section class="max-w-7xl mx-auto w-full px-6 py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-10">
+<!-- Left Column -->
+<div class="lg:col-span-4 flex flex-col gap-8 fade-in-stagger" style="animation-delay: 200ms;">
+<!-- Pipeline Status -->
+<div class="glass-card p-6 relative">
+<h3 class="text-xl font-semibold mb-6">Pipeline Status</h3>
+<div class="relative pl-8 flex flex-col gap-6">
+<div class="pipeline-line animated"></div>
+<!-- Stages 1-4 -->
+<div class="relative">
+<div class="absolute -left-8 top-1 w-6 h-6 rounded-full bg-[#282a30] border border-white/10 flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-[#56e5a9]">check</span>
+</div>
+<h4 class="text-sm font-medium mb-1">Parse Intent</h4>
+<p class="text-[13px] text-[#d8c3ad]">Extracted parameters: 7 days, Rajasthan, Luxury focus.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1 w-6 h-6 rounded-full bg-[#282a30] border border-white/10 flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-[#56e5a9]">check</span>
+</div>
+<h4 class="text-sm font-medium mb-1">Research &amp; Retrieve</h4>
+<p class="text-[13px] text-[#d8c3ad]">Queried Wikivoyage for Jaipur, Jodhpur, Udaipur.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1 w-6 h-6 rounded-full bg-[#282a30] border border-white/10 flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-[#56e5a9]">check</span>
+</div>
+<h4 class="text-sm font-medium mb-1">Logistics Engine</h4>
+<p class="text-[13px] text-[#d8c3ad]">Calculated transit times &amp; optimal routing.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1 w-6 h-6 rounded-full bg-[#282a30] border border-white/10 flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-[#56e5a9]">check</span>
+</div>
+<h4 class="text-sm font-medium mb-1">Budget Allocation</h4>
+<p class="text-[13px] text-[#d8c3ad]">Estimated premium tier costs.</p>
+</div>
+<!-- Active Stage 5 -->
+<div class="relative">
+<div class="absolute -left-[35px] top-1 w-8 h-8 rounded-full bg-[#111319] border border-[#ffc174]/30 flex items-center justify-center z-10 shadow-[0_0_10px_rgba(245,158,11,0.2)]">
+<div class="loader"></div>
+</div>
+<h4 class="text-sm font-medium text-[#ffc174] mb-1">Synthesis</h4>
+<p class="text-[13px] text-[#d8c3ad]">Drafting daily narratives &amp; context...</p>
+</div>
+<!-- Pending Stage 6 -->
+<div class="relative opacity-50">
+<div class="absolute -left-8 top-1 w-6 h-6 rounded-full bg-[#282a30] border border-white/10 flex items-center justify-center z-10">
+<span class="w-2 h-2 rounded-full bg-[#d8c3ad]"></span>
+</div>
+<h4 class="text-sm font-medium mb-1">Final Review</h4>
+<p class="text-[13px] text-[#d8c3ad]">Awaiting synthesis completion.</p>
+</div>
+</div>
+</div>
+<!-- Quality Gates -->
+<div class="glass-card p-6">
+<h3 class="text-xl font-semibold mb-4">Quality Gates</h3>
+<div class="flex flex-col gap-3">
+<div class="flex flex-col gap-1 bg-[#191b22] p-3 rounded-md border border-white/5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#56e5a9]">verified</span>
+<span class="text-sm font-medium">Mechanical Checks</span>
+</div>
+<p class="text-xs text-[#d8c3ad] pl-8 mt-1">✓ Distance bounds verified. Transit times feasible.</p>
+</div>
+<div class="flex flex-col gap-1 bg-[#191b22] p-3 rounded-md border border-white/5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#56e5a9]">verified</span>
+<span class="text-sm font-medium">Judgment Checks</span>
+</div>
+<p class="text-xs text-[#d8c3ad] pl-8 mt-1">✓ Narrative tone aligned with luxury profile.</p>
+</div>
+</div>
+</div>
+<!-- Budget Panel -->
+<div class="glass-card p-6">
+<h3 class="text-xl font-semibold mb-4 flex justify-between items-end">
+                        Budget Estimate
+                        <span class="text-xs text-[#d8c3ad] font-normal">Per Person</span>
+</h3>
+<div class="w-full text-left text-sm border-collapse">
+<div class="flex justify-between py-2 border-b border-white/5">
+<span class="text-[#d8c3ad]">Stay (Premium)</span>
+<span>₹32,000</span>
+</div>
+<div class="flex justify-between py-2 border-b border-white/5">
+<span class="text-[#d8c3ad]">Transport (Private/1AC)</span>
+<span>₹12,400</span>
+</div>
+<div class="flex justify-between py-2 border-b border-white/5">
+<span class="text-[#d8c3ad]">Food &amp; Dining</span>
+<span>₹8,000</span>
+</div>
+<div class="flex justify-between py-2 border-b border-white/5">
+<span class="text-[#d8c3ad]">Activities &amp; Entry</span>
+<span>₹6,000</span>
+</div>
+<div class="flex justify-between py-3 mt-2">
+<span class="text-sm font-medium text-[#ffc174]">Total Est.</span>
+<span class="text-xl font-bold text-[#ffc174]">₹58,400</span>
+</div>
+</div>
+<!-- Swaps Section -->
+<div class="mt-4 pt-4 border-t border-white/10">
+<details class="group">
+<summary class="flex items-center justify-between cursor-pointer text-sm text-[#d8c3ad] hover:text-white">
+<span>Budget Swaps Available</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-3 flex flex-col gap-2 pl-2">
+<div class="text-xs text-[#d8c3ad] flex justify-between items-center border-l-2 border-[#c2410c] pl-2 py-1">
+<span>Swap to Budget Guesthouses</span>
+<span class="text-[#56e5a9]">-₹4,200</span>
+</div>
+<div class="text-xs text-[#d8c3ad] flex justify-between items-center border-l-2 border-[#c2410c] pl-2 py-1">
+<span>Use Public Bus vs Private Taxi</span>
+<span class="text-[#56e5a9]">-₹2,100</span>
+</div>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-8 flex flex-col gap-8 fade-in-stagger" style="animation-delay: 250ms;">
+<!-- Trust Strip -->
+<div class="bg-[#003824]/30 border border-[#56e5a9]/20 rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#56e5a9]" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+<div>
+<p class="text-sm font-medium text-[#56e5a9]">Passed Review • High Confidence</p>
+<h2 class="text-2xl md:text-3xl font-bold mt-1">7 days · Jaipur → Udaipur → Jodhpur</h2>
+</div>
+</div>
+<div class="text-right hidden sm:block">
+<span class="text-sm text-[#d8c3ad] block">Est. Cost</span>
+<span class="text-lg font-bold text-white">₹58,400</span>
+</div>
+</div>
+<!-- Day Card -->
+<div class="glass-card flex flex-col md:flex-row overflow-hidden relative">
+<div class="flex-1 p-6 md:p-8 flex flex-col gap-6 z-10 w-full md:w-[60%]">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-xs font-semibold text-[#ffc174] uppercase tracking-wider">Day 3</span>
+<h3 class="text-2xl font-semibold mt-1">Udaipur: City of Lakes</h3>
+</div>
+</div>
+<!-- Transit Banner -->
+<div class="bg-[#191b22] border border-white/5 rounded-md p-3 flex items-center gap-4">
+<div class="flex items-center justify-center w-8 h-8 rounded-full bg-[#111319] border border-white/10">
+<span class="material-symbols-outlined text-[#d8c3ad] text-[18px]">train</span>
+</div>
+<div class="flex-1 flex items-center justify-between">
+<div>
+<p class="text-sm font-medium">Vande Bharat Exp (20980)</p>
+<p class="text-[13px] text-[#d8c3ad]">Jaipur (15:45) → Udaipur (23:00)</p>
+</div>
+<span class="text-sm font-semibold text-[#ffc174]">₹1,500</span>
+</div>
+</div>
+<!-- Activities -->
+<div class="flex flex-col gap-6 pl-4 relative mt-2">
+<div class="absolute left-[3px] top-2 bottom-0 w-[2px] bg-white/10"></div>
+<!-- Activity 1 -->
+<div class="relative">
+<div class="absolute -left-[18px] top-1.5 w-2 h-2 rounded-full bg-[#ffc174] shadow-[0_0_8px_rgba(245,158,11,0.5)]"></div>
+<div class="flex flex-wrap gap-2 mb-2 items-center">
+<span class="badge bg-white/10 text-white">Morning</span>
+<span class="badge badge-accent">Must Do</span>
+<div class="flex items-center text-[#ffb4ab] ml-auto" title="High Crowd">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+</div>
+<h4 class="text-lg font-medium mb-1">City Palace Complex</h4>
+<p class="text-sm text-[#d8c3ad] mb-2">Monumental complex of 11 palaces, courtyards, and gardens built over 400 years.</p>
+<a class="text-xs text-[#ffc174] hover:underline flex items-center gap-1 w-fit" href="#">
+<span class="material-symbols-outlined text-[14px]">open_in_new</span> Wikivoyage
+                                </a>
+</div>
+<!-- Activity 2 -->
+<div class="relative">
+<div class="absolute -left-[18px] top-1.5 w-2 h-2 rounded-full bg-[#33343b] border border-white/20"></div>
+<div class="flex flex-wrap gap-2 mb-2 items-center">
+<span class="badge bg-white/10 text-white">Evening</span>
+<div class="flex items-center text-[#56e5a9] ml-auto" title="Low Crowd">
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+</div>
+<h4 class="text-lg font-medium mb-1">Lake Pichola Boat Ride</h4>
+<p class="text-sm text-[#d8c3ad] mb-2">Artificial fresh water lake, created in the year 1362 AD. Best experienced during sunset.</p>
+</div>
+</div>
+</div>
+<!-- Map Area (Leaflet Placeholder) -->
+<div class="w-full md:w-[40%] min-h-[300px] border-t md:border-t-0 md:border-l border-white/10 relative bg-[#0c0e14] flex items-center justify-center overflow-hidden">
+<!-- Stylized Map Placeholder -->
+<svg class="absolute inset-0 w-full h-full opacity-30" xmlns="http://www.w3.org/2000/svg">
+<path d="M 50 50 Q 100 150 200 100 T 350 250" fill="none" stroke="#f59e0b" stroke-dasharray="5,5" stroke-width="2"></path>
+<circle cx="50" cy="50" fill="#f59e0b" r="6"></circle>
+<circle cx="200" cy="100" fill="#f59e0b" r="6"></circle>
+<circle cx="350" cy="250" fill="#f59e0b" r="6"></circle>
+<text fill="white" font-family="Inter" font-size="12" x="50" y="40">Jaipur</text>
+<text fill="white" font-family="Inter" font-size="12" x="200" y="90">Ajmer</text>
+<text fill="white" font-family="Inter" font-size="12" x="350" y="240">Udaipur</text>
+</svg>
+<div class="absolute bottom-4 right-4 bg-black/50 backdrop-blur-sm px-2 py-1 rounded text-xs text-white border border-white/10">
+                            Interactive Map Mode
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="max-w-7xl mx-auto w-full px-6 py-20 relative z-10 fade-in-stagger" style="animation-delay: 300ms;">
+<h2 class="text-3xl font-bold mb-8">Earlier Runs</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Gallery Items... (keeping HTML identical structurally but applying new classes if needed, though they look fine based on base styles) -->
+<div class="glass-card rounded-lg overflow-hidden group cursor-pointer p-0">
+<div class="h-48 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC71PCfUDDTP-zEcNf-Teg7rK7wIGzQ61z36XZP-G4p0gYAYlFGBYCJIoQRiwSoNcSvGZjb8KbJDD8SaPHXqVbUYcPVvqQ8CFvKTEkbmC-X3XTD1xHlKtHhs9m8nF4HM0ZxmXtGWI4N4nqxDuGxgfZ6WyMWP1GiSQqDMoQf1ZMhe5V6q_AHbWdo_HWUvABJKCXM3ZLcyVPJ_ScEHgPrAJaCKNAcI6veX4sflP18zMOPxJLhKComFk9XsA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1117] to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h4 class="text-xl font-semibold">Desert Opulence</h4>
+<p class="text-xs font-semibold text-[#ffc174] uppercase mt-1">Jaisalmer • 4 Days</p>
+</div>
+</div>
+</div>
+<div class="glass-card rounded-lg overflow-hidden group cursor-pointer p-0">
+<div class="h-48 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi0pOi3OoVOtEzoeNg768k6e4BemIy9b4N4bjB-WVnof57yppppGfmLYXKhqAbKfjvqCOTkVuqvdTzX2oe0_TYVo-D0KLzZsfp7ccDVc0tFbS8yr93aYGSGlWO8jemFT1PDicnidNbBh4S8EdS3gXQrJ3_ZsndRV9iU4cVCXNHZ3wLxOrxEhDvvb0L-FHaQRfD4WTrnCwf5rs6_ZUDkAdp2Yi2FEwrrE_ZGUA45GV9Da-VMR1ShmJd9Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1117] to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h4 class="text-xl font-semibold">Backwater Retreat</h4>
+<p class="text-xs font-semibold text-[#ffc174] uppercase mt-1">Kerala • 6 Days</p>
+</div>
+</div>
+</div>
+<div class="glass-card rounded-lg overflow-hidden group cursor-pointer p-0">
+<div class="h-48 w-full relative overflow-hidden">
+<img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0JCuhIJsxtBPYIeM7QznsRarzWMLTLMS1Rh1Q_f8jjQ1e96m5NBVaQryLAbL5JeEBESlJNAWe6ap_rnGpIZ0vYcfN5eCSFmNioNQbDL9SQOj1Wia9UjzM1mhn0DBjEM-AJn3sSMHhtFnNfehfPZ4E9SG0sSq7q8LuAiLPNmFjFlsUER78OYQeWl0h8KD8JBYnsSM49zYwWikJV_mjGdCfyxC5-0lL2BuCv6bMFVUk7PK_RYtqYTLJ2g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0f1117] to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h4 class="text-xl font-semibold">Himalayan Escape</h4>
+<p class="text-xs font-semibold text-[#ffc174] uppercase mt-1">Ladakh • 8 Days</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0c0e14] border-t border-white/5 relative z-10 mt-auto w-full">
+<div class="flex flex-col md:flex-row justify-between items-center py-12 px-6 max-w-7xl mx-auto w-full">
+<div class="mb-4 md:mb-0">
+<span class="font-bold text-xl text-[#ffc174] font-['Plus_Jakarta_Sans']">BharatAI Luxury</span>
+<p class="text-sm text-[#d8c3ad] mt-2">© 2024 BharatAI Luxury Travel. Powered by GPT-4o &amp; Wikivoyage Data.</p>
+</div>
+<div class="flex flex-wrap gap-6 justify-center">
+<a class="text-sm text-[#d8c3ad] hover:text-[#ffb95f] transition-colors" href="#">Privacy Policy</a>
+<a class="text-sm text-[#d8c3ad] hover:text-[#ffb95f] transition-colors" href="#">Terms of Service</a>
+<a class="text-sm text-[#d8c3ad] hover:text-[#ffb95f] transition-colors" href="#">AI Ethics</a>
+<a class="text-sm text-[#d8c3ad] hover:text-[#ffb95f] transition-colors" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<!-- WebGL Setup for Background Animation -->
+<script>
+        const canvas = document.getElementById("glcanvas");
+        const gl = canvas.getContext("webgl");
+
+        if (!gl) {
+            console.error("WebGL not supported");
+        }
+
+        const vsSource = `
+            attribute vec4 a_position;
+            varying vec2 v_texCoord;
+            void main() {
+                gl_Position = a_position;
+                v_texCoord = a_position.xy * 0.5 + 0.5;
+            }
+        `;
+
+        const fsSource = `
+            precision highp float;
+            uniform float u_time;
+            uniform vec2 u_resolution;
+
+            varying vec2 v_texCoord;
+
+            // Simplex 2D noise
+            vec3 permute(vec3 x) { return mod(((x*34.0)+1.0)*x, 289.0); }
+
+            float snoise(vec2 v){
+              const vec4 C = vec4(0.211324865405187, 0.366025403784439,
+                       -0.577350269189626, 0.024390243902439);
+              vec2 i  = floor(v + dot(v, C.yy) );
+              vec2 x0 = v -   i + dot(i, C.xx);
+              vec2 i1;
+              i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+              vec4 x12 = x0.xyxy + C.xxzz;
+              x12.xy -= i1;
+              i = mod(i, 289.0);
+              vec3 p = permute( permute( i.y + vec3(0.0, i1.y, 1.0 ))
+              + i.x + vec3(0.0, i1.x, 1.0 ));
+              vec3 m = max(0.5 - vec3(dot(x0,x0), dot(x12.xy,x12.xy),
+                dot(x12.zw,x12.zw)), 0.0);
+              m = m*m ;
+              m = m*m ;
+              vec3 x = 2.0 * fract(p * C.www) - 1.0;
+              vec3 h = abs(x) - 0.5;
+              vec3 ox = floor(x + 0.5);
+              vec3 a0 = x - ox;
+              m *= 1.79284291400159 - 0.85373472095314 * ( a0*a0 + h*h );
+              vec3 g;
+              g.x  = a0.x  * x0.x  + h.x  * x0.y;
+              g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+              return 130.0 * dot(m, g);
+            }
+
+            void main() {
+                vec2 uv = v_texCoord;
+                
+                // Background deep charcoal
+                vec3 color = vec3(0.058, 0.066, 0.090); 
+                
+                // Animated amber glow
+                float n = snoise(uv * 1.5 + u_time * 0.1);
+                float n2 = snoise(uv * 0.8 - u_time * 0.05);
+                
+                vec3 amber = vec3(0.96, 0.62, 0.04); // #f59e0b
+                vec3 purple = vec3(0.25, 0.12, 0.35); // Deep purple
+                
+                float glow = smoothstep(0.1, 0.8, n * n2);
+                color = mix(color, purple, glow * 0.1);
+                color = mix(color, amber, glow * 0.05);
+                
+                // Subtle mandala-like circular pulses
+                float dist = distance(uv, vec2(0.5));
+                float circles = sin(dist * 20.0 - u_time * 0.5) * 0.5 + 0.5;
+                color += amber * smoothstep(0.98, 1.0, circles) * 0.02;
+
+                gl_FragColor = vec4(color, 1.0);
+            }
+        `;
+
+        function compileShader(gl, sourceCode, type) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader, sourceCode);
+            gl.compileShader(shader);
+            if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+                console.error("Shader compile error: " + gl.getShaderInfoLog(shader));
+                gl.deleteShader(shader);
+                return null;
+            }
+            return shader;
+        }
+
+        const vertexShader = compileShader(gl, vsSource, gl.VERTEX_SHADER);
+        const fragmentShader = compileShader(gl, fsSource, gl.FRAGMENT_SHADER);
+
+        const program = gl.createProgram();
+        gl.attachShader(program, vertexShader);
+        gl.attachShader(program, fragmentShader);
+        gl.linkProgram(program);
+
+        const positionAttributeLocation = gl.getAttribLocation(program, "a_position");
+        const positionBuffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([
+            -1, -1,  1, -1, -1,  1,
+            -1,  1,  1, -1,  1,  1,
+        ]), gl.STATIC_DRAW);
+
+        const timeUniformLocation = gl.getUniformLocation(program, "u_time");
+        const resolutionUniformLocation = gl.getUniformLocation(program, "u_resolution");
+
+        function render(time) {
+            time *= 0.001; // convert to seconds
+            
+            // Resize canvas
+            if (canvas.width !== window.innerWidth || canvas.height !== window.innerHeight) {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                gl.viewport(0, 0, canvas.width, canvas.height);
+            }
+
+            gl.useProgram(program);
+            
+            gl.enableVertexAttribArray(positionAttributeLocation);
+            gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
+            gl.vertexAttribPointer(positionAttributeLocation, 2, gl.FLOAT, false, 0, 0);
+            
+            gl.uniform1f(timeUniformLocation, time);
+            gl.uniform2f(resolutionUniformLocation, canvas.width, canvas.height);
+
+            gl.drawArrays(gl.TRIANGLES, 0, 6);
+            requestAnimationFrame(render);
+        }
+
+        requestAnimationFrame(render);
+    </script>
+</body></html>

@@ -1,0 +1,316 @@
+{
+  "constraints": {
+    "region": "Rajasthan",
+    "duration_days": 7,
+    "cities": [
+      "Jaipur",
+      "Udaipur",
+      "Jodhpur"
+    ],
+    "budget_inr": "60000",
+    "currency_note": null,
+    "traveler_type": "resident",
+    "preferences": [
+      "forts",
+      "street food"
+    ],
+    "avoidances": [
+      "crowds"
+    ],
+    "unstated": [
+      "travel dates",
+      "party size",
+      "pace"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "city": "Jaipur",
+      "lodging_area": "Pink City",
+      "blocks": [
+        {
+          "time_of_day": "morning",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Amber Fort",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "medium",
+            "est_cost_inr": "100",
+            "lat": 26.985486,
+            "lon": 75.851345,
+            "why_it_fits": "forts: the headline fort, taken at opening",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 40,
+          "note": "08:00 opening, an hour ahead of the tour buses"
+        },
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Shrinat Lassiwala",
+            "kind": "food",
+            "priority": "nice_to_have",
+            "crowd_level": "medium",
+            "est_cost_inr": "75",
+            "lat": 26.916487,
+            "lon": 75.811199,
+            "why_it_fits": "street food: the oldest lassi stall on MI Road — it sells out later in the day, so it is taken straight after Amber",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 20,
+          "note": "12:30 on MI Road, straight down from Amber and before the day's batch runs out"
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 2,
+      "city": "Jaipur",
+      "lodging_area": "Pink City",
+      "blocks": [
+        {
+          "time_of_day": "morning",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Jaigarh Fort",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "low",
+            "est_cost_inr": "35",
+            "lat": 26.986654,
+            "lon": 75.845654,
+            "why_it_fits": "forts, and quieter than Amber — you hate crowds",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 30,
+          "note": "the quieter hill fort, and the one you will have to yourself"
+        },
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Nahargarh Fort",
+            "kind": "sight",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "50",
+            "lat": 26.939946,
+            "lon": 75.816768,
+            "why_it_fits": "forts, at sunset with few people",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 25,
+          "note": "a 2 km ridge road from Jaigarh; stay for sunset"
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 3,
+      "city": "Jaipur",
+      "lodging_area": "Pink City",
+      "blocks": [
+        {
+          "time_of_day": "morning",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Rawat Mishthan Bhandar",
+            "kind": "food",
+            "priority": "nice_to_have",
+            "crowd_level": "high",
+            "est_cost_inr": "250",
+            "lat": 26.9213,
+            "lon": 75.7952,
+            "why_it_fits": "street food: the pyaz ki kachori Jaipur is known for — packed by 10AM, so taken at opening",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 15,
+          "note": "09:00, when the kachori come out and before the market fills"
+        },
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Galtaji",
+            "kind": "sight",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "100",
+            "lat": 26.91692,
+            "lon": 75.85812,
+            "why_it_fits": "the monkey temple in a ravine outside town — few tour buses go, which is the point",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 25,
+          "note": "a quiet ravine east of the city; back by 18:00, ahead of the 23:00 train"
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 4,
+      "city": "Jodhpur",
+      "lodging_area": "Old City",
+      "blocks": [
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Jodhpur",
+            "name": "Mehrangarh Fort",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "medium",
+            "est_cost_inr": "600",
+            "lat": 26.298056,
+            "lon": 73.018889,
+            "why_it_fits": "forts: the finest in Rajasthan",
+            "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+          },
+          "travel_minutes": 30,
+          "note": "the 05:30 arrival buys a slow morning; the fort from 14:00, and it empties as the coach parties leave"
+        },
+        {
+          "time_of_day": "evening",
+          "finding": {
+            "city": "Jodhpur",
+            "name": "Ghanta Ghar",
+            "kind": "food",
+            "priority": "nice_to_have",
+            "crowd_level": "high",
+            "est_cost_inr": "100",
+            "lat": 26.2951,
+            "lon": 73.024,
+            "why_it_fits": "street food: the clock tower stalls — a dense market, so eaten early before the crowd builds",
+            "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+          },
+          "travel_minutes": 15,
+          "note": "the market is busy at every hour — a short stop, taken knowingly, because street food is a stated love"
+        }
+      ],
+      "intercity_transit": {
+        "origin": "Jaipur",
+        "dest": "Jodhpur",
+        "mode": "overnight_train",
+        "duration_minutes": 444,
+        "cost_inr": "560",
+        "overnight": true,
+        "note": "departs Jaipur 23:00 on day 3, arrives Jodhpur 05:30 on day 4 — saves a hotel night and a travel day"
+      }
+    },
+    {
+      "day": 5,
+      "city": "Jodhpur",
+      "lodging_area": "Old City",
+      "blocks": [
+        {
+          "time_of_day": "morning",
+          "finding": {
+            "city": "Jodhpur",
+            "name": "Jaswant Thada",
+            "kind": "sight",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "30",
+            "lat": 26.303889,
+            "lon": 73.025278,
+            "why_it_fits": "quiet marble cenotaph beside the fort",
+            "source": "https://en.wikivoyage.org/wiki/Jodhpur"
+          },
+          "travel_minutes": 20,
+          "note": "quiet marble cenotaph, near-empty at opening"
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 6,
+      "city": "Udaipur",
+      "lodging_area": "Lal Ghat",
+      "blocks": [
+        {
+          "time_of_day": "evening",
+          "finding": {
+            "city": "Udaipur",
+            "name": "Pichola Lake",
+            "kind": "experience",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "0",
+            "lat": 24.572,
+            "lon": 73.679,
+            "why_it_fits": "calm, uncrowded lakeside evening",
+            "source": "https://en.wikivoyage.org/wiki/Udaipur"
+          },
+          "travel_minutes": 20,
+          "note": null
+        }
+      ],
+      "intercity_transit": {
+        "origin": "Jodhpur",
+        "dest": "Udaipur",
+        "mode": "train",
+        "duration_minutes": 348,
+        "cost_inr": "520",
+        "overnight": false,
+        "note": null
+      }
+    },
+    {
+      "day": 7,
+      "city": "Udaipur",
+      "lodging_area": "Lal Ghat",
+      "blocks": [
+        {
+          "time_of_day": "morning",
+          "finding": {
+            "city": "Udaipur",
+            "name": "Udaipur City Palace",
+            "kind": "sight",
+            "priority": "must_do",
+            "crowd_level": "medium",
+            "est_cost_inr": "300",
+            "lat": 24.576701,
+            "lon": 73.683494,
+            "why_it_fits": "forts and palaces",
+            "source": "https://en.wikivoyage.org/wiki/Udaipur"
+          },
+          "travel_minutes": 15,
+          "note": "09:30 opening, before the midday coach parties"
+        },
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Udaipur",
+            "name": "Jagdish Temple",
+            "kind": "sight",
+            "priority": "nice_to_have",
+            "crowd_level": "medium",
+            "est_cost_inr": "0",
+            "lat": 24.579722,
+            "lon": 73.683611,
+            "why_it_fits": "a short stop steps from the palace; a working temple, busiest at aarti, so taken between services",
+            "source": "https://en.wikivoyage.org/wiki/Udaipur"
+          },
+          "travel_minutes": 10,
+          "note": null
+        }
+      ],
+      "intercity_transit": null
+    }
+  ],
+  "budget": {
+    "stay": "45000",
+    "transport": "12000",
+    "food": "15000",
+    "activities": "8000",
+    "total": "80000",
+    "over_budget": true,
+    "swaps": [],
+    "missing_prices": []
+  },
+  "summary": "Amber at its 08:00 opening, a whole day on the quieter Jaigarh and Nahargarh hill forts, and Mehrangarh in the late afternoon as the coach parties leave. Street food is taken in the morning where it can be — Rawat's kachori at 09:00, Lassiwala before it sells out. Jodhpur's clock-tower market is a short evening stop and it is genuinely crowded at every hour: it is here because you asked for street food, not because we think it is quiet. That is the one trade-off in the plan.",
+  "caveats": []
+}

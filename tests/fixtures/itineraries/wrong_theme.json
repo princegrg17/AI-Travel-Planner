@@ -1,0 +1,130 @@
+{
+  "constraints": {
+    "region": "Rajasthan",
+    "duration_days": 3,
+    "cities": [
+      "Jaipur"
+    ],
+    "budget_inr": "60000",
+    "currency_note": null,
+    "traveler_type": "resident",
+    "preferences": [
+      "forts",
+      "street food"
+    ],
+    "avoidances": [
+      "crowds"
+    ],
+    "unstated": [
+      "travel dates",
+      "party size",
+      "pace"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "city": "Jaipur",
+      "lodging_area": "C-Scheme",
+      "blocks": [
+        {
+          "time_of_day": "evening",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Drop Zone Lounge Bar",
+            "kind": "experience",
+            "priority": "must_do",
+            "crowd_level": "low",
+            "est_cost_inr": "600",
+            "lat": 26.8496,
+            "lon": 75.8093,
+            "why_it_fits": "a night out",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 25,
+          "note": null
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 2,
+      "city": "Jaipur",
+      "lodging_area": "C-Scheme",
+      "blocks": [
+        {
+          "time_of_day": "afternoon",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Sawai Mansingh Stadium",
+            "kind": "experience",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "500",
+            "lat": 26.894031,
+            "lon": 75.803225,
+            "why_it_fits": "an afternoon out",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 30,
+          "note": null
+        },
+        {
+          "time_of_day": "evening",
+          "finding": {
+            "city": "Jaipur",
+            "name": "District 9 Lounge",
+            "kind": "experience",
+            "priority": "must_do",
+            "crowd_level": "low",
+            "est_cost_inr": "150",
+            "lat": 26.8493,
+            "lon": 75.8078,
+            "why_it_fits": "a night out",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 20,
+          "note": null
+        }
+      ],
+      "intercity_transit": null
+    },
+    {
+      "day": 3,
+      "city": "Jaipur",
+      "lodging_area": "C-Scheme",
+      "blocks": [
+        {
+          "time_of_day": "evening",
+          "finding": {
+            "city": "Jaipur",
+            "name": "Rajmandir Cinema",
+            "kind": "experience",
+            "priority": "nice_to_have",
+            "crowd_level": "low",
+            "est_cost_inr": "300",
+            "lat": 26.9146,
+            "lon": 75.8098,
+            "why_it_fits": "an evening film",
+            "source": "https://en.wikivoyage.org/wiki/Jaipur"
+          },
+          "travel_minutes": 20,
+          "note": null
+        }
+      ],
+      "intercity_transit": null
+    }
+  ],
+  "budget": {
+    "stay": "3600",
+    "transport": "900",
+    "food": "1500",
+    "activities": "1550",
+    "total": "7550",
+    "over_budget": false,
+    "swaps": [],
+    "missing_prices": []
+  },
+  "summary": "Jaipur's nightlife and modern entertainment.",
+  "caveats": []
+}
